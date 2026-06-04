@@ -1,0 +1,132 @@
+\documentclass[12pt, a4paper]{article}
+
+% --- PAQUETES GENERALES (Del formato original) ---
+\usepackage{setspace}
+\usepackage[spanish, es-tabla]{babel}
+\usepackage[utf8]{inputenc}
+\usepackage{mathptmx}
+\usepackage[T1]{fontenc}
+\usepackage{geometry}
+\geometry{top=2.5cm, bottom=2.5cm, left=3cm, right=3cm}
+\usepackage{setspace}
+\setstretch{1.5}
+
+% --- PAQUETES GRÁFICOS Y MATEMÁTICOS ---
+\usepackage{amsmath, amsfonts, amssymb}
+\usepackage{graphicx}
+\usepackage{float}
+\usepackage{listings}
+\usepackage{xcolor}
+\usepackage{textcomp}
+\usepackage{hyperref}
+\usepackage{caption}
+\usepackage{csquotes}
+\usepackage{booktabs} 
+
+% --- CONFIGURACIÓN APA 7 (CITAS) ---
+\usepackage[authoryear, round]{natbib}
+
+% --- CONFIGURACIÓN DE TÍTULOS Y FUENTE ---
+\captionsetup[table]{position=top, skip=5pt, font=small, labelfont=bf}
+\captionsetup[figure]{position=top, skip=5pt, font=small, labelfont=bf}
+\newcommand{\source}[1]{\vspace{-5pt} \caption*{\footnotesize \textit{Fuente:} #1}}
+
+% --- CONFIGURACIÓN DE CÓDIGO ---
+% Se mantienen los colores del formato original, pero se adapta a Python
+% porque el contenido nuevo habla de Python/SciPy.
+\definecolor{codegreen}{rgb}{0,0.6,0}
+\definecolor{codegray}{rgb}{0.5,0.5,0.5}
+\definecolor{codepurple}{rgb}{0.58,0,0.82}
+\definecolor{backcolour}{rgb}{0.98,0.98,0.98}
+
+\lstset{ 
+    language=Python, % Adaptado al contenido nuevo
+    backgroundcolor=\color{backcolour},    
+    commentstyle=\color{codegreen},
+    keywordstyle=\color{magenta},
+    numberstyle=\tiny\color{codegray},
+    stringstyle=\color{codepurple},
+    basicstyle=\ttfamily\footnotesize, 
+    breakatwhitespace=false,           
+    breaklines=true,                  
+    captionpos=b,                     
+    keepspaces=true,                  
+    numbers=left,      % En la plantilla 2 tenías números, en la 1 "none". He puesto left por utilidad.               
+    numbersep=5pt,                    
+    showspaces=false,                 
+    showstringspaces=false,
+    showtabs=false,
+    breakatwhitespace=true,
+    tabsize=4,
+    upquote=true,
+    columns=fullflexible,
+    literate={á}{{\'a}}1 {é}{{\'e}}1 {í}{{\'i}}1 {ó}{{\'o}}1 {ú}{{\'u}}1 {ñ}{{\~n}}1
+}
+
+\begin{document}
+
+% --------------------------------------------------------------------------------
+% 1. PORTADA PERSONALIZADA (Estructura del Formato 1 con Datos del Formato 2)
+% --------------------------------------------------------------------------------
+\pagenumbering{roman} 
+
+\begin{titlepage}
+    \centering
+    
+    % Logo ESPOL (Del formato original)
+    \includegraphics[width=12.5cm]{espol.png} \\ 
+    \vspace{0.5cm}
+    
+    % Facultad (Se asume FCNM por ser materia de matemáticas, igual que formato 1)
+    {\Large Facultad de Ciencias de la vida} \\
+    \vspace{1.5cm} 
+    
+    % Título del Proyecto (Del contenido nuevo)
+    {\Huge \textbf{Título del proyecto}} \\
+    \vspace{0.5cm}
+    %{\Large \textit{Aprender a Proteger la Biodiversidad}} \\
+    \vspace{1.5cm}
+    
+    % Datos del Grupo (Del contenido nuevo)
+    {\large
+    \textbf{Grupo N° 6} \\
+    \vspace{0.5cm}
+    \textbf{Materia:} Ciencias de la sostenibilidad \\
+    \textbf{Paralelo:} 12 \\
+    \textbf{Profesor:} Criollo Alvarez Nancy Paulina \\
+    \textbf{Período:} PAO I 2026 \\
+    \vspace{1cm}
+    \textbf{Integrantes:} \\
+Carranza Moncada Christian Josue\\
+Quintero Mairongo Fiorella Maite\\
+Tandazo Sarango Pauleth Natasha\\
+Viejó Magallanes Dylan David\\
+
+    }
+
+    \vfill % Empuja el pie de página al final
+
+    % Fecha (Del contenido nuevo)
+    {\large } \\
+    \vspace{1cm} 
+    
+    % PIE DE PÁGINA (Del formato original)
+    \includegraphics[width=1.0\textwidth]{PIE.jpeg} 
+\end{titlepage}
+
+
+\newpage
+% -----------------------------------------------------------------------------
+% 2. INTRODUCCIÓN
+% -----------------------------------------------------------------------------
+\section{Propuesta}
+Ejemplo 
+\begin{itemize}
+    \item Ejemplo 1
+    \item Ejemplo 2
+    \item Ejemplo 3
+    \item 
+\end{itemize}
+
+Ejemplo
+\end{document}
